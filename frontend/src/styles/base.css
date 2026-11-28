@@ -1,0 +1,52 @@
+:root {
+  color-scheme: dark;
+  --paper: #0c2340;
+  --panel: #123257;
+  --field: #0a1c33;
+  --line: #2b5382;
+  --text: #e8f1ff;
+  --muted: #8fb0d6;
+  --chalk: #ffd23f;
+  --done: #5fd38d;
+  --danger: #ff8a80;
+  --pixel: "Minecraft", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px) 0 0 / 32px 32px,
+    var(--paper);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2 { font-family: var(--pixel); font-weight: 400; margin: 0; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--chalk); outline-offset: 2px; }
+
+.topbar { padding: 16px 28px; background: var(--field); border-bottom: 3px solid var(--chalk); }
+.brand { font-family: var(--pixel); font-size: 20px; }
+
+.hero { padding: 52px 16px 28px; text-align: center; }
+.hero h1 { max-width: 18ch; margin: 0 auto 14px; font-size: clamp(28px, 5vw, 48px); line-height: 1.15; }
+.hero p { max-width: 52ch; margin: 0 auto; color: var(--muted); font-size: 18px; }
+
+.page { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; display: grid; gap: 16px; }
+
+.button { padding: 10px 16px; background: var(--panel); border: 2px solid var(--line); border-radius: 6px; font-weight: 600; }
+.button:hover:not(:disabled) { background: #1a4170; }
+.button:disabled { opacity: 0.5; cursor: default; }
+.button.primary { background: var(--chalk); border-color: #b8921a; color: #241b00; }
+.button.primary:hover:not(:disabled) { background: #ffe07a; }
+
+.error { margin: 0; color: var(--danger); }
+.muted { color: var(--muted); }
+.footer { padding: 0 16px 32px; text-align: center; color: var(--muted); font-size: 13px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
